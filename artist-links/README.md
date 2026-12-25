@@ -9,3 +9,10 @@
 - To correct a mistake, change the decision and its date. Do not delete the line.
 
 The list is not complete. Names without a line, and names where an artist is missing, have not been decided yet.
+
+## New artists
+
+`new-artists.tsv` contains artists that have no songs of their own on a chart and appear only together with others, for example "Lil Jon" in "Usher Featuring Lil Jon & Ludacris". They need their own entry in the database before their links from `decisions.tsv` can be added.
+
+- `wikidata` is the number of the artist at wikidata.org. It can be wrong if several artists share a name.
+- To correct a mistake, change the decision here and for the artist's links in `decisions.tsv`.
