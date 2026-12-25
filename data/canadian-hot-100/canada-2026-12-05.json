@@ -1,0 +1,906 @@
+{
+  "name": "Canada",
+  "chart_date": "2026-12-05",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "All I Want For Christmas Is You",
+      "artist": "Mariah Carey",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Kingdom Of Fear",
+      "artist": "Cameron Whitcomb",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Boston",
+      "artist": "Stella Lefty",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Stupid Song",
+      "artist": "Olivia Rodrigo",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 12,
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Underneath The Tree",
+      "artist": "Kelly Clarkson",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 14,
+      "title": "It's The Most Wonderful Time Of The Year",
+      "artist": "Andy Williams",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 15,
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 16,
+      "title": "It's Beginning To Look A Lot Like Christmas",
+      "artist": "Michael Buble",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Patient Zero",
+      "artist": "Taylor Swift",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Hate That I Made You Love Me",
+      "artist": "Ariana Grande",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Feliz Navidad",
+      "artist": "Jose Feliciano",
+      "position": {
+        "Last Week": "37",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 22,
+      "title": "Ain't In LA",
+      "artist": "ADELA",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Nicole Kidman",
+      "artist": "ADELA",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 25,
+      "title": "Lies",
+      "artist": "Zach Bryan Featuring Lana Del Rey",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Been By Now",
+      "artist": "Morgan Wallen",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Expectations",
+      "artist": "Olivia Rodrigo Featuring Chappell Roan",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 30,
+      "title": "The Christmas Song (Merry Christmas To You)",
+      "artist": "Nat \"King\" Cole",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 31,
+      "title": "Snowman",
+      "artist": "Sia",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 32,
+      "title": "A Holly Jolly Christmas",
+      "artist": "Burl Ives",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "position": {
+        "Last Week": "40",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Buble",
+      "position": {
+        "Last Week": "43",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Jaded",
+      "artist": "Koe Wetzel & Ella Langley",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Wonderful Christmastime",
+      "artist": "Paul McCartney",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 38,
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Jingle Bells",
+      "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 40,
+      "title": "White Christmas (1947)",
+      "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 41,
+      "title": "Please Come Home For Christmas",
+      "artist": "Eagles",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 42,
+      "title": "Draw You Out",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "61",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 43,
+      "title": "Happy Xmas (War Is Over)",
+      "artist": "John & Yoko/The Plastic Ono Band With The Harlem Community Choir",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 44,
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artist": "Gene Autry",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 35
+      }
+    },
+    {
+      "rank": 45,
+      "title": "It's Beginning To Look A Lot Like Christmas",
+      "artist": "Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 46,
+      "title": "Take Me Back (Leave Me There)",
+      "artist": "Cody Johnson",
+      "position": {
+        "Last Week": "38",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 47,
+      "title": "BbY WOW",
+      "artist": "Karol G With Judeline & rusowsky",
+      "position": {
+        "Last Week": "35",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 48,
+      "title": "Deck The Halls",
+      "artist": "Nat King Cole",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 49,
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 50,
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 50
+      }
+    },
+    {
+      "rank": 51,
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "position": {
+        "Last Week": "53",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 52,
+      "title": "Petal",
+      "artist": "Ariana Grande",
+      "position": {
+        "Last Week": "41",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 53,
+      "title": "Impulsive",
+      "artist": "Thekidszn",
+      "position": {
+        "Last Week": "46",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 54,
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "position": {
+        "Last Week": "50",
+        "Peak Position": 50
+      }
+    },
+    {
+      "rank": 55,
+      "title": "Animal",
+      "artist": "KATSEYE",
+      "position": {
+        "Last Week": "42",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 56,
+      "title": "Nothing",
+      "artist": "Steve Lacy",
+      "position": {
+        "Last Week": "51",
+        "Peak Position": 50
+      }
+    },
+    {
+      "rank": 57,
+      "title": "Burn This Shit Down",
+      "artist": "Travis Scott",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 57
+      }
+    },
+    {
+      "rank": 58,
+      "title": "Rethink Some Things",
+      "artist": "Luke Combs",
+      "position": {
+        "Last Week": "55",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 59,
+      "title": "Blood In Your Eyes",
+      "artist": "Tove Lo",
+      "position": {
+        "Last Week": "79",
+        "Peak Position": 59
+      }
+    },
+    {
+      "rank": 60,
+      "title": "Unethical",
+      "artist": "Faouzia",
+      "position": {
+        "Last Week": "60",
+        "Peak Position": 57
+      }
+    },
+    {
+      "rank": 61,
+      "title": "Get To Drinkin'",
+      "artist": "Zach John King",
+      "position": {
+        "Last Week": "58",
+        "Peak Position": 58
+      }
+    },
+    {
+      "rank": 62,
+      "title": "Quebec",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "52",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 63,
+      "title": "Oh Yeah?",
+      "artist": "Steve Lacy",
+      "position": {
+        "Last Week": "57",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 64,
+      "title": "Solar Eclipse",
+      "artist": "Drake & Don Toliver",
+      "position": {
+        "Last Week": "54",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 65,
+      "title": "onsra",
+      "artist": "comehelpglo",
+      "position": {
+        "Last Week": "56",
+        "Peak Position": 29
+      }
+    },
+    {
+      "rank": 66,
+      "title": "The Feeling",
+      "artist": "Steve Lacy",
+      "position": {
+        "Last Week": "62",
+        "Peak Position": 62
+      }
+    },
+    {
+      "rank": 67,
+      "title": "Party With The Boys",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "48",
+        "Peak Position": 48
+      }
+    },
+    {
+      "rank": 68,
+      "title": "Starting From Zero",
+      "artist": "Justice Featuring Michael McDonald",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 68
+      }
+    },
+    {
+      "rank": 69,
+      "title": "Ahh Yea",
+      "artist": "Playboi Carti",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 69
+      }
+    },
+    {
+      "rank": 70,
+      "title": "RHYNO",
+      "artist": "Travis Scott",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 61
+      }
+    },
+    {
+      "rank": 71,
+      "title": "Lost In It",
+      "artist": "Gracie Abrams",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 71
+      }
+    },
+    {
+      "rank": 72,
+      "title": "Think As You Drunk",
+      "artist": "Riley Green",
+      "position": {
+        "Last Week": "64",
+        "Peak Position": 48
+      }
+    },
+    {
+      "rank": 73,
+      "title": "Ya Hit",
+      "artist": "Future Featuring Drake, Travis Scott & Loe Shimmy",
+      "position": {
+        "Last Week": "45",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 74,
+      "title": "Cigarette Smoke",
+      "artist": "Olivia Rodrigo",
+      "position": {
+        "Last Week": "72",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 75,
+      "title": "Empty Words",
+      "artist": "Corey Kent",
+      "position": {
+        "Last Week": "71",
+        "Peak Position": 68
+      }
+    },
+    {
+      "rank": 76,
+      "title": "Misery",
+      "artist": "Alex Sampson",
+      "position": {
+        "Last Week": "65",
+        "Peak Position": 51
+      }
+    },
+    {
+      "rank": 77,
+      "title": "Run Away With Me",
+      "artist": "Carly Rae Jepsen",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 77
+      }
+    },
+    {
+      "rank": 78,
+      "title": "Count Up",
+      "artist": "Gunna",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 78
+      }
+    },
+    {
+      "rank": 79,
+      "title": "Cold Shoulder",
+      "artist": "Drake, Don Toliver & Yebba",
+      "position": {
+        "Last Week": "67",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 80,
+      "title": "Snakeskin Boots",
+      "artist": "Miranda Lambert & Ella Langley",
+      "position": {
+        "Last Week": "76",
+        "Peak Position": 70
+      }
+    },
+    {
+      "rank": 81,
+      "title": "Lodi When",
+      "artist": "Zach Bryan",
+      "position": {
+        "Last Week": "66",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 82,
+      "title": "Was It Ever Love",
+      "artist": "Naomi Sharon",
+      "position": {
+        "Last Week": "70",
+        "Peak Position": 63
+      }
+    },
+    {
+      "rank": 83,
+      "title": "Crazy For You",
+      "artist": "Lana Del Rey",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 83
+      }
+    },
+    {
+      "rank": 84,
+      "title": "Bad Times",
+      "artist": "Imael Angel",
+      "position": {
+        "Last Week": "73",
+        "Peak Position": 62
+      }
+    },
+    {
+      "rank": 85,
+      "title": "Duvet",
+      "artist": "boa",
+      "position": {
+        "Last Week": "63",
+        "Peak Position": 57
+      }
+    },
+    {
+      "rank": 86,
+      "title": "Brand New Chanel$",
+      "artist": "Slayyyter",
+      "position": {
+        "Last Week": "91",
+        "Peak Position": 86
+      }
+    },
+    {
+      "rank": 87,
+      "title": "Just A Woman",
+      "artist": "Lainey Wilson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 87
+      }
+    },
+    {
+      "rank": 88,
+      "title": "Take Me Home (4 Christmas)",
+      "artist": "Olivia Rodrigo",
+      "position": {
+        "Last Week": "69",
+        "Peak Position": 44
+      }
+    },
+    {
+      "rank": 89,
+      "title": "Who Told You That",
+      "artist": "Tucker Wetmore",
+      "position": {
+        "Last Week": "81",
+        "Peak Position": 77
+      }
+    },
+    {
+      "rank": 90,
+      "title": "Drink Things Through",
+      "artist": "Josh Ross",
+      "position": {
+        "Last Week": "80",
+        "Peak Position": 80
+      }
+    },
+    {
+      "rank": 91,
+      "title": "Lover, You Should've Come Over",
+      "artist": "Jeff Buckley",
+      "position": {
+        "Last Week": "86",
+        "Peak Position": 80
+      }
+    },
+    {
+      "rank": 92,
+      "title": "Serial Kisser",
+      "artist": "Devon Cole",
+      "position": {
+        "Last Week": "89",
+        "Peak Position": 87
+      }
+    },
+    {
+      "rank": 93,
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.. & Etienne de Crecy",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 93
+      }
+    },
+    {
+      "rank": 94,
+      "title": "Mi Chico",
+      "artist": "DJ Goja, Jason Derulo & Melody",
+      "position": {
+        "Last Week": "75",
+        "Peak Position": 53
+      }
+    },
+    {
+      "rank": 95,
+      "title": "TF?",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 95
+      }
+    },
+    {
+      "rank": 96,
+      "title": "I'm A Song",
+      "artist": "Stephen Wilson Jr. Featuring Chris Stapleton",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 96
+      }
+    },
+    {
+      "rank": 97,
+      "title": "After Dark",
+      "artist": "James Barker Band",
+      "position": {
+        "Last Week": "74",
+        "Peak Position": 61
+      }
+    },
+    {
+      "rank": 98,
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "position": {
+        "Last Week": "78",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 99,
+      "title": "Hands Up",
+      "artist": "Jelly Roll",
+      "position": {
+        "Last Week": "83",
+        "Peak Position": 72
+      }
+    },
+    {
+      "rank": 100,
+      "title": "Done For",
+      "artist": "Max McNown",
+      "position": {
+        "Last Week": "88",
+        "Peak Position": 73
+      }
+    }
+  ]
+}

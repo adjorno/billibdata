@@ -1,0 +1,456 @@
+{
+  "name": "Hip-Hop",
+  "chart_date": "2026-04-11",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "I Just Might",
+      "artist": "Bruno Mars",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Folded",
+      "artist": "Kehlani",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 3,
+      "title": "E85",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Yukon",
+      "artist": "Justin Bieber",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Mutt",
+      "artist": "Leon Thomas",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Father",
+      "artist": "Ye & Travis Scott",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Body",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Pop Dat Thang",
+      "artist": "DaBaby",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Let 'Em Know",
+      "artist": "T.I.",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 10,
+      "title": "What You Saying",
+      "artist": "Lil Uzi Vert",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 11,
+      "title": "King",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Motion Party",
+      "artist": "BossMan Dlow",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Punch Drunk",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Whatever Works",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 15,
+      "title": "This A Must",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Raindance",
+      "artist": "Dave & Tems",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 17,
+      "title": "PREACHER MAN",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Mama's Favorite",
+      "artist": "Ye Featuring Nine Vicious",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Bully",
+      "artist": "Ye & CeeLo Green",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Sisters And Brothers",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 21,
+      "title": "I Can't Wait",
+      "artist": "Ye Featuring Lauryn Hill",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 22,
+      "title": "White Lines",
+      "artist": "Ye & Andre Troutman",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Beauty And The Beast",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Circles",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 25,
+      "title": "What You Need",
+      "artist": "Tems",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Mrs. Trendsetter",
+      "artist": "Lil Baby",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Griddle",
+      "artist": "Yeat & Don Toliver",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Damn",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Watching Us",
+      "artist": "Wale & Leon Thomas",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Ever Since U Left Me (I Went Deaf)",
+      "artist": "French Montana & Max B",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 31,
+      "title": "FDO",
+      "artist": "Pooh Shiesty",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 32,
+      "title": "This One Here",
+      "artist": "Ye",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Secondhand",
+      "artist": "Don Toliver Featuring Rema",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Stay Here 4 Life",
+      "artist": "A$AP Rocky Featuring Brent Faiyaz",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Butterflies.",
+      "artist": "Brent Faiyaz",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 36,
+      "title": "ATM",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 37,
+      "title": "BOO",
+      "artist": "H3adband",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 38,
+      "title": "Call Back",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Friend Do",
+      "artist": "Belly Gang Ku$hington Featuring YKNIECE",
+      "position": {
+        "Last Week": "48",
+        "Peak Position": 29
+      }
+    },
+    {
+      "rank": 40,
+      "title": "B B B",
+      "artist": "Juvenile Featuring Genesisthegawd Or & Megan Thee Stallion",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 41,
+      "title": "Gemstone",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 42,
+      "title": "Feeling On My Body (Remix)",
+      "artist": "Taffy & PLUTO",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 43,
+      "title": "Who TF Iz U",
+      "artist": "J. Cole",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 44,
+      "title": "Excavator",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 45,
+      "title": "Hang Wit A Bad Bitch",
+      "artist": "Sexyy Red & Key Glock",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 46,
+      "title": "Rendezvous",
+      "artist": "Don Toliver Featuring Yeat",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 47,
+      "title": "Rooms",
+      "artist": "Mike Will Made-It, YoungBoy Never Broke Again & Chief Keef",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 48,
+      "title": "Bruce Wayne",
+      "artist": "YoungBoy Never Broke Again",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 49,
+      "title": "Purpose General",
+      "artist": "Yeat",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 49
+      }
+    },
+    {
+      "rank": 50,
+      "title": "Don't Kill The Party",
+      "artist": "Ty Dolla $ign Featuring Quavo & Juicy J",
+      "position": {
+        "Last Week": "42",
+        "Peak Position": 23
+      }
+    }
+  ]
+}

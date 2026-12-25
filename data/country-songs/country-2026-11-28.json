@@ -1,0 +1,456 @@
+{
+  "name": "Country",
+  "chart_date": "2026-11-28",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Boston",
+      "artist": "Stella Lefty",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Jaded",
+      "artist": "Koe Wetzel & Ella Langley",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Last Thing You Need",
+      "artist": "Morgan Wallen",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Been By Now",
+      "artist": "Morgan Wallen",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Loving Life Again",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Lies",
+      "artist": "Zach Bryan Featuring Lana Del Rey",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 9,
+      "title": "I Can't Love You Anymore",
+      "artist": "Ella Langley & Morgan Wallen",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Take Me Back (Leave Me There)",
+      "artist": "Cody Johnson",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Phone, Keys, Wallet",
+      "artist": "Lainey Wilson & John Mayer",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Rethink Some Things",
+      "artist": "Luke Combs",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Get To Drinkin'",
+      "artist": "Zach John King",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Empty Words",
+      "artist": "Corey Kent",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 15,
+      "title": "Think As You Drunk",
+      "artist": "Riley Green",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Something To Lose",
+      "artist": "Stella Lefty With Vincent Mason",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Painted You Pretty",
+      "artist": "Hudson Westbrook",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Say So",
+      "artist": "Dan + Shay",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 19,
+      "title": "I Knew It, I Knew You",
+      "artist": "Taylor Swift",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Cowgirl",
+      "artist": "Shaboozey",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Here Then We're Gone",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 22,
+      "title": "Snakeskin Boots",
+      "artist": "Miranda Lambert & Ella Langley",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Hands Up",
+      "artist": "Jelly Roll",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Pouring",
+      "artist": "Mack Geiger",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 25,
+      "title": "String By",
+      "artist": "Mack Geiger",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Bet On That",
+      "artist": "Blake Whiten",
+      "position": {
+        "Last Week": "25",
+        "Peak Position": 25
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Anytime Soon",
+      "artist": "Jason Aldean",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Water At A Wedding",
+      "artist": "Greylan James",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Worth Your Wild",
+      "artist": "Russell Dickerson",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 29
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Kid Myself",
+      "artist": "John Morgan",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 31,
+      "title": "Medicine",
+      "artist": "Megan Moroney",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 32,
+      "title": "What You Want",
+      "artist": "Vincent Mason",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Dying In This House",
+      "artist": "Mack Geiger",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Kinda Love It",
+      "artist": "Lainey Wilson",
+      "position": {
+        "Last Week": "42",
+        "Peak Position": 29
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Be There In A Minute",
+      "artist": "Thomas Rhett",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Who Told You That",
+      "artist": "Tucker Wetmore",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 25
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Horseback",
+      "artist": "Cody Johnson",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 37
+      }
+    },
+    {
+      "rank": 38,
+      "title": "Mess",
+      "artist": "Jordan Davis",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Torn",
+      "artist": "U2 Featuring Dolly Parton",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 40,
+      "title": "Move On",
+      "artist": "Kevin Powers & Shaboozey",
+      "position": {
+        "Last Week": "40",
+        "Peak Position": 40
+      }
+    },
+    {
+      "rank": 41,
+      "title": "Killin' Me",
+      "artist": "Parker McCollum",
+      "position": {
+        "Last Week": "38",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 42,
+      "title": "Lodi When",
+      "artist": "Zach Bryan",
+      "position": {
+        "Last Week": "35",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 43,
+      "title": "You For Me (Smoky Mountain Demo)",
+      "artist": "Megan Moroney",
+      "position": {
+        "Last Week": "43",
+        "Peak Position": 43
+      }
+    },
+    {
+      "rank": 44,
+      "title": "Let Him In Anyway",
+      "artist": "Blake Shelton",
+      "position": {
+        "Last Week": "45",
+        "Peak Position": 44
+      }
+    },
+    {
+      "rank": 45,
+      "title": "If I Don't Leave I'm Gonna Stay",
+      "artist": "Carly Pearce & Riley Green",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 40
+      }
+    },
+    {
+      "rank": 46,
+      "title": "Workin' Man",
+      "artist": "Gavin Adcock",
+      "position": {
+        "Last Week": "48",
+        "Peak Position": 38
+      }
+    },
+    {
+      "rank": 47,
+      "title": "Overrated",
+      "artist": "Warren Zeiders & Bellah Mae",
+      "position": {
+        "Last Week": "41",
+        "Peak Position": 41
+      }
+    },
+    {
+      "rank": 48,
+      "title": "That's Just Me",
+      "artist": "Riley Green",
+      "position": {
+        "Last Week": "50",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 49,
+      "title": "Thoughts Of You",
+      "artist": "Ole 60",
+      "position": {
+        "Last Week": "49",
+        "Peak Position": 41
+      }
+    },
+    {
+      "rank": 50,
+      "title": "Remember Me That Way",
+      "artist": "Kenny Chesney",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 50
+      }
+    }
+  ]
+}

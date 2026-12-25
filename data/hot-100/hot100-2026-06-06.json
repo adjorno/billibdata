@@ -1,0 +1,906 @@
+{
+  "name": "Hot 100",
+  "chart_date": "2026-06-06",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Janice STFU",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Shabang",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 5,
+      "title": "The Cure",
+      "artist": "Olivia Rodrigo",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Ran To Atlanta",
+      "artist": "Drake Featuring Future & Molly Santana",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 7,
+      "title": "So Easy (To Fall In Love)",
+      "artist": "Olivia Dean",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 8,
+      "title": "I Just Might",
+      "artist": "Bruno Mars",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Whisper My Name",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 11,
+      "title": "National Treasures",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Drop Dead",
+      "artist": "Olivia Rodrigo",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 13,
+      "title": "I Can't Love You Anymore",
+      "artist": "Ella Langley & Morgan Wallen",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Dracula",
+      "artist": "Tame Impala & JENNIE",
+      "position": {
+        "Last Week": "25",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 15,
+      "title": "2 Hard 4 The Radio",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Stateside",
+      "artist": "PinkPantheress With Zara Larsson",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Folded",
+      "artist": "Kehlani",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Boston",
+      "artist": "Stella Lefty",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Plot Twist",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 22,
+      "title": "Make Them Pay",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Homewrecker",
+      "artist": "sombr",
+      "position": {
+        "Last Week": "40",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Dust",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 25,
+      "title": "Midnight Sun",
+      "artist": "Zara Larsson",
+      "position": {
+        "Last Week": "38",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Sleepless In A Hotel Room",
+      "artist": "Luke Combs",
+      "position": {
+        "Last Week": "37",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 27,
+      "title": "B's On The Table",
+      "artist": "Drake Featuring 21 Savage",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Burning Bridges",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "position": {
+        "Last Week": "45",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Chicago",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 31,
+      "title": "Human Nature",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "44",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 32,
+      "title": "Change My Mind",
+      "artist": "Riley Green",
+      "position": {
+        "Last Week": "49",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Babydoll",
+      "artist": "Dominic Fike",
+      "position": {
+        "Last Week": "46",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 34,
+      "title": "What Did I Miss?",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Make Them Cry",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Be By You",
+      "artist": "Luke Combs",
+      "position": {
+        "Last Week": "54",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Loving Life Again",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "53",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 38,
+      "title": "E85",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "50",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Little Birdie",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 40,
+      "title": "Pop Dat Thang",
+      "artist": "DaBaby",
+      "position": {
+        "Last Week": "51",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 41,
+      "title": "The Great Divide",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "52",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 42,
+      "title": "I'm Spent",
+      "artist": "Drake Featuring Loe Shimmy",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 34
+      }
+    },
+    {
+      "rank": 43,
+      "title": "Don't Stop 'Til You Get Enough",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 44,
+      "title": "Swim",
+      "artist": "BTS",
+      "position": {
+        "Last Week": "55",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 45,
+      "title": "Don’t Worry",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 46,
+      "title": "American Girls",
+      "artist": "Harry Styles",
+      "position": {
+        "Last Week": "62",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 47,
+      "title": "Freakin' Out",
+      "artist": "Dexter And The Moonrocks",
+      "position": {
+        "Last Week": "60",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 48,
+      "title": "Hit The Wall",
+      "artist": "Gracie Abrams",
+      "position": {
+        "Last Week": "48",
+        "Peak Position": 48
+      }
+    },
+    {
+      "rank": 49,
+      "title": "Brunette",
+      "artist": "Tucker Wetmore",
+      "position": {
+        "Last Week": "59",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 50,
+      "title": "Don't We",
+      "artist": "Morgan Wallen",
+      "position": {
+        "Last Week": "69",
+        "Peak Position": 48
+      }
+    },
+    {
+      "rank": 51,
+      "title": "Make Them Remember",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 52,
+      "title": "iloveitiloveitiloveit",
+      "artist": "Bella Kay",
+      "position": {
+        "Last Week": "64",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 53,
+      "title": "Make Them Know",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 54,
+      "title": "Doors",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "58",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 55,
+      "title": "Cinderella",
+      "artist": "Mac Miller Featuring Ty Dolla $ign",
+      "position": {
+        "Last Week": "80",
+        "Peak Position": 55
+      }
+    },
+    {
+      "rank": 56,
+      "title": "Hoe Phase",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 57,
+      "title": "WNBA",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 58,
+      "title": "Classic",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "35",
+        "Peak Position": 35
+      }
+    },
+    {
+      "rank": 59,
+      "title": "Lush Life",
+      "artist": "Zara Larsson",
+      "position": {
+        "Last Week": "75",
+        "Peak Position": 35
+      }
+    },
+    {
+      "rank": 60,
+      "title": "Die On This Hill",
+      "artist": "Sienna Spiro",
+      "position": {
+        "Last Week": "70",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 61,
+      "title": "Body",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "68",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 62,
+      "title": "Motion Party",
+      "artist": "BossMan Dlow",
+      "position": {
+        "Last Week": "77",
+        "Peak Position": 41
+      }
+    },
+    {
+      "rank": 63,
+      "title": "Turn This Truck Around",
+      "artist": "Jordan Davis",
+      "position": {
+        "Last Week": "84",
+        "Peak Position": 57
+      }
+    },
+    {
+      "rank": 64,
+      "title": "Dandelion",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "73",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 65,
+      "title": "Fever Dream",
+      "artist": "Alex Warren",
+      "position": {
+        "Last Week": "66",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 66,
+      "title": "Spend Dat",
+      "artist": "Yung Miami",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 66
+      }
+    },
+    {
+      "rank": 67,
+      "title": "Let 'Em Know",
+      "artist": "T.I.",
+      "position": {
+        "Last Week": "79",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 68,
+      "title": "Bottom Of Your Boots",
+      "artist": "Ella Langley",
+      "position": {
+        "Last Week": "78",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 69,
+      "title": "Firm Friends",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 31
+      }
+    },
+    {
+      "rank": 70,
+      "title": "Fortworth",
+      "artist": "Drake Featuring PARTYNEXTDOOR",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 71,
+      "title": "Orbiter",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "83",
+        "Peak Position": 56
+      }
+    },
+    {
+      "rank": 72,
+      "title": "White Keys",
+      "artist": "Dominic Fike",
+      "position": {
+        "Last Week": "87",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 73,
+      "title": "Don't Tell On Me",
+      "artist": "Jason Aldean",
+      "position": {
+        "Last Week": "89",
+        "Peak Position": 67
+      }
+    },
+    {
+      "rank": 74,
+      "title": "Hate How You Look",
+      "artist": "Josh Ross",
+      "position": {
+        "Last Week": "91",
+        "Peak Position": 70
+      }
+    },
+    {
+      "rank": 75,
+      "title": "Dry Spell",
+      "artist": "Kacey Musgraves",
+      "position": {
+        "Last Week": "98",
+        "Peak Position": 55
+      }
+    },
+    {
+      "rank": 76,
+      "title": "Beautiful Things",
+      "artist": "Megan Moroney",
+      "position": {
+        "Last Week": "95",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 77,
+      "title": "High Fives",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "43",
+        "Peak Position": 43
+      }
+    },
+    {
+      "rank": 78,
+      "title": "Raindance",
+      "artist": "Dave & Tems",
+      "position": {
+        "Last Week": "96",
+        "Peak Position": 49
+      }
+    },
+    {
+      "rank": 79,
+      "title": "Slap The City",
+      "artist": "Drake & Qendresa",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 80,
+      "title": "McArthur",
+      "artist": "HARDY, Eric Church, Morgan Wallen & Tim McGraw",
+      "position": {
+        "Last Week": "97",
+        "Peak Position": 31
+      }
+    },
+    {
+      "rank": 81,
+      "title": "Road Trips",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "42",
+        "Peak Position": 42
+      }
+    },
+    {
+      "rank": 82,
+      "title": "Self Aware",
+      "artist": "Temper City",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 73
+      }
+    },
+    {
+      "rank": 83,
+      "title": "Woman",
+      "artist": "Kane Brown",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 81
+      }
+    },
+    {
+      "rank": 84,
+      "title": "Porch Light",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "90",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 85,
+      "title": "Cheetah Print",
+      "artist": "Drake & Sexyy Red",
+      "position": {
+        "Last Week": "41",
+        "Peak Position": 41
+      }
+    },
+    {
+      "rank": 86,
+      "title": "Willing And Able",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "86",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 87,
+      "title": "What You Need",
+      "artist": "Tems",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 56
+      }
+    },
+    {
+      "rank": 88,
+      "title": "Rein Me In",
+      "artist": "Sam Fender & Olivia Dean",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 64
+      }
+    },
+    {
+      "rank": 89,
+      "title": "Rethink Some Things",
+      "artist": "Luke Combs",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 46
+      }
+    },
+    {
+      "rank": 90,
+      "title": "White Bone",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "57",
+        "Peak Position": 57
+      }
+    },
+    {
+      "rank": 91,
+      "title": "End Of August",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "94",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 92,
+      "title": "Pinky Up",
+      "artist": "KATSEYE",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 93,
+      "title": "American Cars",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "99",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 94,
+      "title": "My Way",
+      "artist": "Riley Green",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 91
+      }
+    },
+    {
+      "rank": 95,
+      "title": "Dashboard",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "100",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 96,
+      "title": "Gen 5",
+      "artist": "Drake",
+      "position": {
+        "Last Week": "56",
+        "Peak Position": 56
+      }
+    },
+    {
+      "rank": 97,
+      "title": "Noble",
+      "artist": "F3miii",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 90
+      }
+    },
+    {
+      "rank": 98,
+      "title": "Damned If I Do",
+      "artist": "Vincent Mason",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 89
+      }
+    },
+    {
+      "rank": 99,
+      "title": "Mr. Know It All",
+      "artist": "Teddy Swims",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 76
+      }
+    },
+    {
+      "rank": 100,
+      "title": "Staying Still",
+      "artist": "Noah Kahan",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 44
+      }
+    }
+  ]
+}
