@@ -4,6 +4,7 @@
 
 - One line for each link, separated by tabs, encoded in UTF-8 and sorted by bytes.
 - Artists are listed by name, because the numbers in the database change when it is rebuilt.
+- `source` names the group in which a link was approved. The groups were checked with samples only, so single links can be wrong. A whole group can be undone.
 - `decision` is `approved` or `rejected`. A rejected link is kept, so that it is not suggested again.
 - To correct a mistake, change the decision and its date. Do not delete the line.
 
