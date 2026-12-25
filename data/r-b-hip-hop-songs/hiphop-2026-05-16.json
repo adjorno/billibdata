@@ -1,0 +1,456 @@
+{
+  "name": "Hip-Hop",
+  "chart_date": "2026-05-16",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "I Just Might",
+      "artist": "Bruno Mars",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Folded",
+      "artist": "Kehlani",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Yukon",
+      "artist": "Justin Bieber",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Pop Dat Thang",
+      "artist": "DaBaby",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Human Nature",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 8,
+      "title": "E85",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Don't Stop 'Til You Get Enough",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Body",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Let 'Em Know",
+      "artist": "T.I.",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Rock With You",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Dirty Diana",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Motion Party",
+      "artist": "BossMan Dlow",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 15,
+      "title": "P.Y.T. (Pretty Young Thing)",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Smooth Criminal",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 17,
+      "title": "The Way You Make Me Feel",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Raindance",
+      "artist": "Dave & Tems",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Bad",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Cinderella",
+      "artist": "Mac Miller Featuring Ty Dolla $ign",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Remember The Time",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 22,
+      "title": "You Rock My World",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Chicago",
+      "artist": "Michael Jackson",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "What You Saying",
+      "artist": "Lil Uzi Vert",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 25,
+      "title": "What You Need",
+      "artist": "Tems",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Fallin'",
+      "artist": "Chris Brown Featuring Leon Thomas",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Obvious",
+      "artist": "Chris Brown",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Father",
+      "artist": "Ye & Travis Scott",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Noble",
+      "artist": "F3miii",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Ever Since U Left Me (I Went Deaf)",
+      "artist": "French Montana & Max B",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 31,
+      "title": "GOMF",
+      "artist": "Latto Featuring GloRilla",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 32,
+      "title": "Stay Here 4 Life",
+      "artist": "A$AP Rocky Featuring Brent Faiyaz",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Good Flirts",
+      "artist": "Baby Keem Featuring Kendrick Lamar & Momo Boyd",
+      "position": {
+        "Last Week": "40",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Butterflies.",
+      "artist": "Brent Faiyaz",
+      "position": {
+        "Last Week": "37",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Hang Wit A Bad Bitch",
+      "artist": "Sexyy Red & Key Glock",
+      "position": {
+        "Last Week": "38",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Secondhand",
+      "artist": "Don Toliver Featuring Rema",
+      "position": {
+        "Last Week": "41",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Shoulda Never",
+      "artist": "Kehlani Featuring Usher",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 38,
+      "title": "B B B",
+      "artist": "Juvenile Featuring Genesisthegawd Or & Megan Thee Stallion",
+      "position": {
+        "Last Week": "47",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Same Sh!t",
+      "artist": "Isaiah Rashad",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 40,
+      "title": "Call Back",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "46",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 41,
+      "title": "Rooms",
+      "artist": "Mike Will Made-It, YoungBoy Never Broke Again & Chief Keef",
+      "position": {
+        "Last Week": "45",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 42,
+      "title": "ATM",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "44",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 43,
+      "title": "Bruce Wayne",
+      "artist": "YoungBoy Never Broke Again",
+      "position": {
+        "Last Week": "49",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 44,
+      "title": "Friend Do",
+      "artist": "Belly Gang Ku$hington Featuring YKNIECE",
+      "position": {
+        "Last Week": "50",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 45,
+      "title": "Watching Us",
+      "artist": "Wale & Leon Thomas",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 46,
+      "title": "Excavator",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 47,
+      "title": "IT'$ OK",
+      "artist": "Bryson Tiller",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 47
+      }
+    },
+    {
+      "rank": 48,
+      "title": "Minks In Miami",
+      "artist": "Rick Ro$$, French Montana & Max B",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 43
+      }
+    },
+    {
+      "rank": 49,
+      "title": "Feeling On My Body (Remix)",
+      "artist": "Taffy & PLUTO",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 50,
+      "title": "Gemstone",
+      "artist": "Don Toliver",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 16
+      }
+    }
+  ]
+}
