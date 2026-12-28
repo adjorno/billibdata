@@ -11,6 +11,13 @@
       "prefix": "hot100"
     },
     {
+      "name": "Global 200",
+      "folder": "billboard-global-200",
+      "size": 200,
+      "start_date": "2020-09-19",
+      "prefix": "global-200"
+    },
+    {
       "name": "Country",
       "folder": "country-songs",
       "size": 50,
