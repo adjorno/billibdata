@@ -1,0 +1,366 @@
+{
+  "name": "Mainstream Rock",
+  "chart_date": "2017-07-22",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Song #3",
+      "artist": "Stone Sour",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Run",
+      "artist": "Foo Fighters",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Now That We're Dead",
+      "artist": "Metallica",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Lights Out",
+      "artist": "Royal Blood",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 5,
+      "title": "The Violence",
+      "artist": "Rise Against",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 5
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Little One",
+      "artist": "Highly Suspect",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Black Rose",
+      "artist": "Volbeat Featuring Danko Jones",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Alone",
+      "artist": "I Prevail",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Highway Tune",
+      "artist": "Greta Van Fleet",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Revolution Radio",
+      "artist": "Green Day",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Let You Down",
+      "artist": "Seether",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Oh Lord",
+      "artist": "In This Moment",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Help",
+      "artist": "Papa Roach",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 14,
+      "title": "American Dreams",
+      "artist": "Papa Roach",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 15,
+      "title": "Back To The River",
+      "artist": "Pretty Reckless Featuring Warren Haynes",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Love Falls",
+      "artist": "HellYeah",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 18,
+      "title": "LOUD (F**k It)",
+      "artist": "Motionless in White",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Sick Of Me",
+      "artist": "Beartooth",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 20,
+      "title": "The Way You Used To Do",
+      "artist": "Queens Of The Stone Age",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Anti-Everything",
+      "artist": "DED",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 22,
+      "title": "Bullfight",
+      "artist": "A Day to Remember",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Rivers",
+      "artist": "Chevelle",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Go To War",
+      "artist": "Nothing More",
+      "position": {
+        "Last Week": "25",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 25,
+      "title": "Baby",
+      "artist": "Royal Republic",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 25
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Judas",
+      "artist": "Fozzy",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Hurricane",
+      "artist": "Thrice",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 27
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Black Is The Soul",
+      "artist": "Korn",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 29,
+      "title": "I Want It All",
+      "artist": "Hell Or Highwater",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 25
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Dig Down",
+      "artist": "Muse",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 31,
+      "title": "Here Until Forever",
+      "artist": "In Flames",
+      "position": {
+        "Last Week": "35",
+        "Peak Position": 31
+      }
+    },
+    {
+      "rank": 32,
+      "title": "Back To Me",
+      "artist": "Of Mice & Men",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 33,
+      "title": "God Damn",
+      "artist": "Avenged Sevenfold",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Aftermath",
+      "artist": "As Lions",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Freeze Me",
+      "artist": "Death From Above 1979",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 35
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Must Be Nice",
+      "artist": "Nickelback",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Where The Wind Blows",
+      "artist": "Blacktop Mojo",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 37
+      }
+    },
+    {
+      "rank": 38,
+      "title": "The Come Up",
+      "artist": "Shaman's Harvest",
+      "position": {
+        "Last Week": "37",
+        "Peak Position": 37
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Nimble Bastard",
+      "artist": "Incubus",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 40,
+      "title": "Sorry Not Sorry",
+      "artist": "Gemini Syndrome",
+      "position": {
+        "Last Week": "40",
+        "Peak Position": 40
+      }
+    }
+  ]
+}

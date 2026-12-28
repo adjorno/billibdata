@@ -1,0 +1,366 @@
+{
+  "name": "Mainstream Rock",
+  "chart_date": "1991-11-30",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Get A Leg Up",
+      "artist": "John Mellencamp",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Top Of The World",
+      "artist": "Van Halen",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Heavy Fuel",
+      "artist": "Dire Straits",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 4,
+      "title": "No Son Of Mine",
+      "artist": "Genesis",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Dreamline",
+      "artist": "Rush",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 6,
+      "title": "I've Got A Lot To Learn About Love",
+      "artist": "The Storm",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Into The Great Wide Open",
+      "artist": "Tom Petty And The Heartbreakers",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 8,
+      "title": "The Sky Is Crying",
+      "artist": "Stevie Ray Vaughan And Double Trouble",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Saturday Night's Alright For Fighting",
+      "artist": "The Who",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Mysterious Ways",
+      "artist": "U2",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 11,
+      "title": "No More Tears",
+      "artist": "Ozzy Osbourne",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Another Rainy Night (Without You)",
+      "artist": "Queensryche",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 9
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Roll The Bones",
+      "artist": "Rush",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Send Me An Angel",
+      "artist": "Scorpions",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 15,
+      "title": "The Fly",
+      "artist": "U2",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Out In The Cold",
+      "artist": "Tom Petty And The Heartbreakers",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Enter Sandman",
+      "artist": "Metallica",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Don't Cry",
+      "artist": "Guns N' Roses",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Shining Star",
+      "artist": "INXS",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 14
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 21,
+      "title": "The Fire Inside",
+      "artist": "Bob Seger & The Silver Bullet Band",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 22,
+      "title": "It's Been A Long Time",
+      "artist": "Southside Johnny & The Asbury Jukes",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Pretzel Logic",
+      "artist": "The New York Rock & Soul Revue",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Shot Of Poison",
+      "artist": "Lita Ford",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 25,
+      "title": "The Unforgiven",
+      "artist": "Metallica",
+      "position": {
+        "Last Week": "31",
+        "Peak Position": 25
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Love & Happiness",
+      "artist": "John Mellencamp",
+      "position": {
+        "Last Week": "38",
+        "Peak Position": 26
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Can't Stop This Thing We Started",
+      "artist": "Bryan Adams",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 28,
+      "title": "There's Another Side",
+      "artist": "RTZ",
+      "position": {
+        "Last Week": "25",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 29,
+      "title": "November Rain",
+      "artist": "Guns N' Roses",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Call It What You Want",
+      "artist": "Tesla",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 31,
+      "title": "To Be With You",
+      "artist": "Mr. Big",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 32,
+      "title": "What About Now",
+      "artist": "Robbie Robertson",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 15
+      }
+    },
+    {
+      "rank": 33,
+      "title": "Wild On The Run",
+      "artist": "Tall Stories",
+      "position": {
+        "Last Week": "42",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Slow Ride",
+      "artist": "Bonnie Raitt",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 35,
+      "title": "Watch Yourself",
+      "artist": "Eric Clapton",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 36,
+      "title": "The Innocent",
+      "artist": "Drivin' N' Cryin'",
+      "position": {
+        "Last Week": "34",
+        "Peak Position": 30
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Wild Hearted Son",
+      "artist": "The Cult",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 38,
+      "title": "Live And Let Die",
+      "artist": "Guns N' Roses",
+      "position": {
+        "Last Week": "33",
+        "Peak Position": 20
+      }
+    },
+    {
+      "rank": 39,
+      "title": "All She Wrote",
+      "artist": "Firehouse",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 40,
+      "title": "Helter Skelter",
+      "artist": "Aerosmith",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 21
+      }
+    }
+  ]
+}

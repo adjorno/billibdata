@@ -1,0 +1,366 @@
+{
+  "name": "Mainstream Rock",
+  "chart_date": "1997-01-25",
+  "tracks": [
+    {
+      "rank": 1,
+      "title": "Blow Up The Outside World",
+      "artist": "Soundgarden",
+      "position": {
+        "Last Week": "2",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Lady Picture Show",
+      "artist": "Stone Temple Pilots",
+      "position": {
+        "Last Week": "1",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 3,
+      "title": "One Headlight",
+      "artist": "The Wallflowers",
+      "position": {
+        "Last Week": "5",
+        "Peak Position": 3
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Hero Of The Day",
+      "artist": "Metallica",
+      "position": {
+        "Last Week": "3",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Swallowed",
+      "artist": "Bush",
+      "position": {
+        "Last Week": "4",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Half The World",
+      "artist": "Rush",
+      "position": {
+        "Last Week": "7",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Have You Seen Mary",
+      "artist": "Sponge",
+      "position": {
+        "Last Week": "12",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Looking For",
+      "artist": "Stir",
+      "position": {
+        "Last Week": "11",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Long Day",
+      "artist": "matchbox 20",
+      "position": {
+        "Last Week": "8",
+        "Peak Position": 8
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Desperately Wanting",
+      "artist": "Better Than Ezra",
+      "position": {
+        "Last Week": "14",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Open Up Your Eyes",
+      "artist": "Tonic",
+      "position": {
+        "Last Week": "6",
+        "Peak Position": 2
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Can't Get This Stuff No More",
+      "artist": "Van Halen",
+      "position": {
+        "Last Week": "16",
+        "Peak Position": 12
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Just Another Day",
+      "artist": "John Mellencamp",
+      "position": {
+        "Last Week": "15",
+        "Peak Position": 13
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Bound For The Floor",
+      "artist": "Local H",
+      "position": {
+        "Last Week": "10",
+        "Peak Position": 10
+      }
+    },
+    {
+      "rank": 15,
+      "title": "Me Wise Magic",
+      "artist": "Van Halen",
+      "position": {
+        "Last Week": "9",
+        "Peak Position": 1
+      }
+    },
+    {
+      "rank": 16,
+      "title": "What I Got",
+      "artist": "Sublime",
+      "position": {
+        "Last Week": "13",
+        "Peak Position": 11
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Greedy Fly",
+      "artist": "Bush",
+      "position": {
+        "Last Week": "24",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 18,
+      "title": "King Nothing",
+      "artist": "Metallica",
+      "position": {
+        "Last Week": "30",
+        "Peak Position": 18
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Discotheque",
+      "artist": "U2",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Grow Your Own",
+      "artist": "Darlahood",
+      "position": {
+        "Last Week": "17",
+        "Peak Position": 16
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Abuse Me",
+      "artist": "Silverchair",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 22,
+      "title": "A Long December",
+      "artist": "Counting Crows",
+      "position": {
+        "Last Week": "26",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 23,
+      "title": "All I Want",
+      "artist": "The Offspring",
+      "position": {
+        "Last Week": "39",
+        "Peak Position": 23
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Would?",
+      "artist": "Alice in Chains",
+      "position": {
+        "Last Week": "20",
+        "Peak Position": 19
+      }
+    },
+    {
+      "rank": 25,
+      "title": "Stinkfist",
+      "artist": "Tool",
+      "position": {
+        "Last Week": "18",
+        "Peak Position": 17
+      }
+    },
+    {
+      "rank": 26,
+      "title": "Bang Bang",
+      "artist": "ZZ Top",
+      "position": {
+        "Last Week": "22",
+        "Peak Position": 22
+      }
+    },
+    {
+      "rank": 27,
+      "title": "Trip Free Life",
+      "artist": "The Hazies",
+      "position": {
+        "Last Week": "23",
+        "Peak Position": 21
+      }
+    },
+    {
+      "rank": 28,
+      "title": "Climb That Hill",
+      "artist": "Tom Petty And The Heartbreakers",
+      "position": {
+        "Last Week": "21",
+        "Peak Position": 6
+      }
+    },
+    {
+      "rank": 29,
+      "title": "Bittersweet Me",
+      "artist": "R.E.M.",
+      "position": {
+        "Last Week": "19",
+        "Peak Position": 7
+      }
+    },
+    {
+      "rank": 30,
+      "title": "Over Now",
+      "artist": "Alice in Chains",
+      "position": {
+        "Last Week": "25",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 31,
+      "title": "Stuck On You",
+      "artist": "Failure",
+      "position": {
+        "Last Week": "32",
+        "Peak Position": 31
+      }
+    },
+    {
+      "rank": 32,
+      "title": "Change The Locks",
+      "artist": "Tom Petty And The Heartbreakers",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 32
+      }
+    },
+    {
+      "rank": 33,
+      "title": "The Wake-Up Bomb",
+      "artist": "R.E.M.",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 33
+      }
+    },
+    {
+      "rank": 34,
+      "title": "Fire Water Burn",
+      "artist": "Bloodhound Gang",
+      "position": {
+        "Last Week": "28",
+        "Peak Position": 28
+      }
+    },
+    {
+      "rank": 35,
+      "title": "F.N.T.",
+      "artist": "Semisonic",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 35
+      }
+    },
+    {
+      "rank": 36,
+      "title": "Off He Goes",
+      "artist": "Pearl Jam",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 36
+      }
+    },
+    {
+      "rank": 37,
+      "title": "Mach 5",
+      "artist": "The Presidents Of The United States Of America",
+      "position": {
+        "Last Week": "29",
+        "Peak Position": 24
+      }
+    },
+    {
+      "rank": 38,
+      "title": "Angels Of The Silences",
+      "artist": "Counting Crows",
+      "position": {
+        "Last Week": "27",
+        "Peak Position": 4
+      }
+    },
+    {
+      "rank": 39,
+      "title": "Through Your Hands",
+      "artist": "Don Henley",
+      "position": {
+        "Last Week": "-",
+        "Peak Position": 39
+      }
+    },
+    {
+      "rank": 40,
+      "title": "I Was Wrong",
+      "artist": "Social Distortion",
+      "position": {
+        "Last Week": "36",
+        "Peak Position": 12
+      }
+    }
+  ]
+}
