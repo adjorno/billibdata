@@ -1,8 +1,14 @@
-# Charts
+# Chart data of M14N
 
-Every chart has its own folder with one JSON file per week. `metadata_billboard.json` lists the charts.
+The source of truth for the charts in [M14N](https://github.com/adjorno/m14n). Its database can be built again from these files.
 
-## Fields of a chart in `metadata_billboard.json`
+| Folder | Content |
+|---|---|
+| `data` | The charts. Every chart has its own folder with one JSON file per week, and `metadata_billboard.json` lists the charts |
+| [`artist-links`](artist-links/README.md) | Relations between artists, such as a duet and its two artists |
+| [`duplicates`](duplicates/README.md) | Songs and artists that are written in more than one way |
+
+## Fields of a chart in `data/metadata_billboard.json`
 
 | Field | Meaning |
 |---|---|
